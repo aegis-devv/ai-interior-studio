@@ -1,0 +1,19 @@
+# Fresh hosting for the new site — separate from your old website.
+# This creates a BRAND-NEW Worker called "inch-by-inch".
+# Your old site / old Worker is not touched.
+name = "inch-by-inch"
+compatibility_date = "2026-10-15"
+compatibility_flags = ["nodejs_compat"]
+
+# Built output from `bun run build` (nitro preset cloudflare-module)
+main = ".output/server/index.mjs"
+
+[assets]
+directory = ".output/public"
+binding = "ASSETS"
+
+# Custom domain is attached AFTER first deploy:
+#   Workers & Pages -> inch-by-inch -> Settings -> Domains & Routes -> Add Custom Domain
+#   -> enter `inch-by-inch.dev` (and `www.inch-by-inch.dev` if you want)
+# No MX / email records are created by this — domain stays email-free
+# unless you manually add Gmail/Workspace records later.
