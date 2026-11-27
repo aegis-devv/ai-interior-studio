@@ -40,7 +40,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
           to="/"
           className="font-display text-2xl font-light focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
         >
-          Inch <span className="italic text-primary">By Inch</span>
+          Inch<span className="italic text-primary">ByInch</span>
         </Link>
         <nav aria-label="Primary navigation" className="hidden items-center gap-10 md:flex">
           {navLinks.map((link) => (
@@ -76,7 +76,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
               onClick={() => setOpen(false)}
               className="font-display text-2xl font-light text-background focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
             >
-              Inch <span className="italic text-primary">By Inch</span>
+              Inch<span className="italic text-primary">ByInch</span>
             </Link>
             <Button
               variant="menuInverse"
@@ -150,7 +150,7 @@ export function Footer() {
           </div>
         </div>
         <div className="text-left text-label text-muted-foreground lg:text-right">
-          <p>© 2026 Inch By Inch Studio</p>
+          <p>© 2026 InchByInch Studio</p>
           <p className="mt-2">Bardhaman · West Bengal</p>
         </div>
       </div>

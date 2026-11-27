@@ -8,13 +8,13 @@ import { projects } from "@/lib/studio-data";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Inch By Inch — Interiors Shaped by Light" },
+      { title: "InchByInch — Interiors Shaped by Light" },
       {
         name: "description",
         content:
-          "Inch By Inch creates restrained residential and hospitality interiors in stone, timber and changing light.",
+          "InchByInch creates restrained residential and hospitality interiors in stone, timber and changing light.",
       },
-      { property: "og:title", content: "Inch By Inch — Interiors Shaped by Light" },
+      { property: "og:title", content: "InchByInch — Interiors Shaped by Light" },
       {
         property: "og:description",
         content:

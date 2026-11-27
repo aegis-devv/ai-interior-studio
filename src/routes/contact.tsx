@@ -16,13 +16,13 @@ const MAPS_DIRECTIONS =
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact & Studio — Inch By Inch" },
+      { title: "Contact & Studio — InchByInch" },
       {
         name: "description",
         content:
           "Visit, call or WhatsApp Inch by Inch to fulfil your dream — 4.9-rated interior designer in Bardhaman, West Bengal.",
       },
-      { property: "og:title", content: "Contact & Studio — Inch By Inch" },
+      { property: "og:title", content: "Contact & Studio — InchByInch" },
       {
         property: "og:description",
         content: "D.V.C. More, Bardhaman. Open daily, closes 8:30 pm. Call or WhatsApp us today.",
@@ -115,7 +115,7 @@ function ContactPage() {
                   <div>
                     <p className="text-label text-primary">Direct line</p>
                     <p className="mt-1 font-display text-2xl font-light sm:text-3xl">
-                      Inch By Inch Studio
+                      InchByInch Studio
                     </p>
                   </div>
                   <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-3 py-1 text-xs text-primary">
