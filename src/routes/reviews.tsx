@@ -10,14 +10,14 @@ const REVIEW_LINK = `https://www.google.com/maps/search/${encodeURIComponent("In
 export const Route = createFileRoute("/reviews")({
   head: () => ({
     meta: [
-      { title: "Reviews — InchByInch" },
+      { title: "Reviews — Inch By Inch" },
       {
         name: "description",
         content:
-          "Real Google reviews for InchByInch interiors — storage-smart flats, artistic walls and professional finishing.",
+          "Real Google reviews for Inch By Inch interiors — storage-smart flats, artistic walls and professional finishing.",
       },
-      { property: "og:title", content: "Reviews — InchByInch" },
-      { property: "og:description", content: "What clients say about working with InchByInch." },
+      { property: "og:title", content: "Reviews — Inch By Inch" },
+      { property: "og:description", content: "What clients say about working with Inch By Inch." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

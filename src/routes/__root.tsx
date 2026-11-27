@@ -78,10 +78,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "InchByInch — Interior Studio" },
+      { title: "Inch By Inch — Interior Studio" },
       { name: "description", content: "Architectural interiors shaped through light, honest materials and restraint." },
-      { name: "author", content: "InchByInch" },
-      { property: "og:site_name", content: "InchByInch" },
+      { name: "author", content: "Inch By Inch" },
+      { property: "og:site_name", content: "Inch By Inch" },
       { property: "og:type", content: "website" },
       { property: "og:image", content: "/og-image.jpg" },
       { name: "twitter:card", content: "summary_large_image" },

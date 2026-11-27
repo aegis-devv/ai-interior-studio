@@ -6,12 +6,12 @@ import ownerPhoto from "@/assets/hero6.png";
 export const Route = createFileRoute("/philosophy")({
   head: () => ({
     meta: [
-      { title: "Philosophy — InchByInch" },
+      { title: "Philosophy — Inch By Inch" },
       {
         name: "description",
-        content: "Meet the founder of InchByInch. Warm light, honest materials and homes that are easy to live in.",
+        content: "Meet the founder of Inch By Inch. Warm light, honest materials and homes that are easy to live in.",
       },
-      { property: "og:title", content: "Philosophy — InchByInch" },
+      { property: "og:title", content: "Philosophy — Inch By Inch" },
       {
         property: "og:description",
         content: "Our founder's promise, three design rules and a simple 3-step process.",
@@ -106,7 +106,7 @@ function PhilosophyPage() {
             <div className="relative overflow-hidden rounded-[1.5rem]">
               <img
                 src={ownerPhoto}
-                alt="Founder of InchByInch"
+                alt="Founder of Inch By Inch"
                 width={816}
                 height={1020}
                 fetchPriority="high"
@@ -117,7 +117,7 @@ function PhilosophyPage() {
                   i
                 </span>
                 <span className="text-[11px] font-bold uppercase tracking-[0.18em]">
-                  Founder · InchByInch
+                  Founder · Inch By Inch
                 </span>
               </div>
             </div>
@@ -143,7 +143,7 @@ function PhilosophyPage() {
               the clutter, so your home looks beautiful long after the photographs are taken.
             </p>
             <p className="mt-6 border-l-2 border-primary pl-4 text-sm font-bold uppercase tracking-[0.16em]">
-              — Founder, InchByInch
+              — Founder, Inch By Inch
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link
